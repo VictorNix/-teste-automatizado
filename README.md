@@ -43,8 +43,7 @@
 ![TA-03 problem_user](evidencias/ta-03-problem-user.png) 
 ![TA-04 problem_user](evidencias/ta-04-problem-user.png) 
  
-Vídeo da reprodução: [evidencias/reproducao-standard-user.mp4 ou link do YouTube 
-não listado] 
+Vídeo da reprodução: gravacoes/TA-06.json
  
 ## Defeito encontrado 
 [link da issue] 
@@ -56,8 +55,9 @@ não listado]
 4. Clique em Replay 
  
 ## Respostas às perguntas para refletir 
-1. [resposta] 
-2. [resposta] 
-3. [resposta] 
-4. [resposta] 
-5. [resposta] 
+1. O **Modo** de execução mudou de *Manual* para **Automatizado**, pois os passos foram executados e conferidos diretamente pelo Gravador do Chrome. O **Motivo** passou a ser **Teste novo e regressão** (em vez de apenas *Teste novo*), pois a gravação criada foi reutilizada para reavaliar o sistema sob a condição do `problem_user`.
+2. A verificação (asserção) traduz o resultado esperado para a ferramenta. É o passo que instrui a automação a validar se um elemento específico ou mensagem esperada surgiu na tela.
+3. O teste **TA-04 (Finalizar compra)** falhou durante a etapa de formulário do checkout, quando a tentativa de preencher os dados do comprador impediu a conclusão da compra. O defeito das **imagens duplicadas dos produtos** (todos exibindo a foto do cachorro de óculos) não foi identificado pela automação.
+4. Em testes repetitivos e frequentes de fluxos críticos, especialmente em **testes de regressão** e cenários com grande volume de dados.
+* *Exemplo:* Reproduzir automaticamente a validação de login e checkout a cada nova versão enviada para produção.
+5. Os arquivos `.json` representam o teste automatizado em formato portátil. Se a loja for atualizada semanalmente, a equipe pode importá-los no Gravador e rodar o **teste de regressão** completo em questão de segundos. Isso garante que os fluxos vitais do sistema (autenticação, carrinho e compra) continuem funcionando perfeitamente sem exigir o esforço manual de reexecutar todos os passos.
