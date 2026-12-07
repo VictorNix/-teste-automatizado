@@ -23,7 +23,7 @@
 | --- | --- | --- | --- | 
 | TA-01 | Entra com standard_user e secret_sauce | O título Products aparece na página de produtos | grava[Uploading TA-01 Login valido.json…]()
 coes/ta-01.json | 
-| TA-02 | Verificar se o usuário não entra com a senha incorreta | Quando foi digitado a senha incorreta e a perto o botao Ligin | gravacoes/ta-02.json | 
+| TA-02 | Verificar se o usuário não entra com a senha incorreta | Quando foi digitado a senha incorreta e a perto o botao Ligin | gravacoes/TA-02 Login invalido.json | 
 | TA-03 | [ ] | [ ] | gravacoes/ta-03.json | 
 | TA-04 | [ ] | [ ] | gravacoes/ta-04.json | 
  
