@@ -24,7 +24,7 @@
 | TA-01 | Entra com standard_user e secret_sauce | O título Products aparece na página de produtos | gravacoes/TA-01 Login valido.json | 
 | TA-02 | Verificar se o usuário não entra com a senha incorreta | Quando foi digitada a senha incorreta e aperto o botão Login | gravacoes/TA-02 Login invalido.json | 
 | TA-03 | Entra, clica em Add to cart no produto Sauce Labs Backpack  | Irá ver se a função de adicionar item no carrinho está funcionando | gravacoes/TA-03 Adicionar ao carrinho.json | 
-| TA-04 | Entra, adiciona a mochila, abre o carrinho e conclui a compra  | Vai verificar se a função de finalizar compra está funcionando | gravacoes/ta-04.json |  
+| TA-04 | Entra, adiciona a mochila, abre o carrinho e conclui a compra  | Vai verificar se a função de finalizar compra está funcionando | gravacoes/TA-04 Finalizar compra.json |  
  
 ## Resultados 
 | Teste | standard_user | problem_user | Observação | 
