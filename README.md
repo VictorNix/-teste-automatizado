@@ -29,10 +29,10 @@
 ## Resultados 
 | Teste | standard_user | problem_user | Observação | 
 | --- | --- | --- | --- | 
-| TA-01 | [Passou/Falhou] | [Passou/Falhou] | [ ] | 
-| TA-02 | [Passou/Falhou] | Não se aplica | [ ] | 
-| TA-03 | [Passou/Falhou] | [Passou/Falhou] | [ ] | 
-| TA-04 | [Passou/Falhou] | [Passou/Falhou] | [ ] | 
+| TA-01 | Passou | Passou | Aconteceu como foi previsto; consegui entrar nos perfis standard_user usando a senha problem_sauce | 
+| TA-02 | Passou | Não se aplica | [ ] | 
+| TA-03 | Passou | Passou | A única coisa que eu tenho para colocar defeito foi no perfil problem_user, onde os produtos têm a mesma imagem, o que vai prejudicar o usuário na hora de escolher os produtos | 
+| TA-04 | Passou | Falhou | No perfil problem_user não foi possível finalizar a compra porque, quando ia colocar o sobrenome no campo indicado pelo sistema, o sobrenome vai para o campo nome e, quando vai finalizar a compra, fica como se não tivesse adicionado o sobrenome do usuário. |  
  
 ## Evidências 
 ![TA-01](evidencias/ta-01-passou.png) 
